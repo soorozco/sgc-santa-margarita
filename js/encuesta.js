@@ -5,6 +5,7 @@
 
 // Mapa habitación → área (para poder filtrar en el panel por servicio)
 const ROOMS_BY_AREA = {
+  'Ambulatorio': ['AMB'],
   'Central Juan Pablo II': ['JP01','JP02','JP03','JP04','JP05','JP06','JP07','JP08','JP09','JP10','JP11','JP12','JP13','JP14','JP15','JP16','JP17'],
   'Central Planta Baja (PB)': ['PB104','PB105','PB107','PB109','PB111','PB112','PB113','PB114','PB115','PB116','PB117'],
   'Central Planta Baja (PA)': ['PA204','PA206','PA207','PA212','PA213','PA214','PA215','PA216','PA218'],

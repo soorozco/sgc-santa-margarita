@@ -40,6 +40,7 @@ const METRIC_KEY = {
 
 // ── Rooms by area ─────────────────────────────────────────────
 const ROOMS_BY_AREA = {
+  'Ambulatorio':                 ['AMB'],
   'Central Juan Pablo II':       ['JP01','JP02','JP03','JP04','JP05','JP06','JP07','JP08',
                                    'JP09','JP10','JP11','JP12','JP13','JP14','JP15','JP16','JP17'],
   'Central Planta Baja (PB)':    ['PB104','PB105','PB107','PB109','PB111','PB112',
